@@ -2500,7 +2500,7 @@
 
 ## TypeScript 
 
-- [12123124/0prompt](https://github.com/12123124/0prompt) - 
+- [12123124/0prompt](https://github.com/12123124/0prompt) - Adaptive red-team testing and security benchmarking CLI for LLM endpoints.
 - [Urigo/urql](https://github.com/Urigo/urql) - The highly customizable and versatile GraphQL client with which you add on features like normalized caching as you grow.
 - [FrickHazard/typescript-riemann-hypothesis](https://github.com/FrickHazard/typescript-riemann-hypothesis) - Proving the Riemann Hypothesis in Typescript type system
 - [michidk/sidebyside](https://github.com/michidk/sidebyside) - Open one URL in Firefox, Chromium, Epiphany and more side by side, each a real browser in its own Linux VM running in WebAssembly in your tab. A static page, no server.
@@ -2976,7 +2976,7 @@
 
 ## jq 
 
-- [wader/jqjq](https://github.com/wader/jqjq) - jq implementation of jq
+- [wader/jqjq](https://github.com/wader/jqjq) - I heard you like jq
 
 
 ## License
